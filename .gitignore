@@ -1,0 +1,57 @@
+# ============================================
+# SECRETOS - NUNCA SE SUBEN A GITHUB
+# ============================================
+.env
+*.env
+secretos/
+credenciales/
+*.pem
+*.key
+
+# ============================================
+# ARCHIVOS DE PYTHON
+# ============================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.ipynb_checkpoints/
+
+# ============================================
+# ENTORNOS VIRTUALES
+# ============================================
+venv/
+env/
+.venv/
+
+# ============================================
+# EDITORES
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============================================
+# DATOS DEL PROYECTO
+# ============================================
+# Los correos descargados tienen datos personales de clientes
+# NUNCA los subas a GitHub (Ley 1581 de 2012)
+datos/correos_crudos/
+datos/correos_etiquetados/
+datos/clientes_mock.csv
+
+# ============================================
+# ARCHIVOS DE SISTEMA
+# ============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================
+# LOGS
+# ============================================
+*.log
+logs/
