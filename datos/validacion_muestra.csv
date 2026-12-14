@@ -1,0 +1,6 @@
+﻿archivo,remitente,valido,motivo
+correo_0001.json,borjacalderonjavierandres@gmail.com,False,no está en el Excel de clientes
+correo_0002.json,lilianaojeda.1500@gmail.com,True,coincide con cliente
+correo_0003.json,yolandavfontalvo@gmail.com,False,no está en el Excel de clientes
+correo_0004.json,jimeneznayibe35@gmail.com,True,coincide con cliente
+correo_0005.json,gerencia@teleconet.co,False,no está en el Excel de clientes

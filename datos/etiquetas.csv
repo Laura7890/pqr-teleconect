@@ -1,0 +1,551 @@
+archivo,asunto,remitente,fecha,tipo,categoria,prioridad,notas
+correo_0001.json,Retiro del Internet y televisión,desconocido,2026-10-13 15:59:46+00:00,peticion,sin_info,media,
+correo_0002.json,(sin asunto),desconocido,2026-10-13 15:51:55+00:00,peticion,sin_info,media,
+correo_0003.json,Re: Buenas tardes mí nombre es Yolanda Villarreal Fontalvo me dirijo a ustedes para que por favor por este medio me envíen el Paz y Salvo gracias quedó atenta,desconocido,2026-10-13 15:35:39+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0004.json,(sin asunto),desconocido,2026-10-13 15:05:16+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0005.json,Fwd: factura,desconocido,2026-10-12 13:33:26+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0006.json,Re: RV: Solicitud de cancelación inmediata del servicio de televisión y revisión de tarifa de internet,desconocido,2026-10-11 19:15:11+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0007.json,Buenas tardes mí nombre es Yolanda Villarreal Fontalvo me dirijo a ustedes para que por favor por este medio me envíen el Paz y Salvo gracias quedó atenta,desconocido,2026-10-09 20:26:17+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0008.json,"Re: Asunto: PQR – 25 días sin servicio, cobro sin descuentos, solicitud de cancelación y dificultades para presentar PQRv",desconocido,2026-10-09 16:48:21+00:00,queja,retiro,alta,AUTO: etiquetado por Claude Haiku
+correo_0009.json,Cartas de retiro de Internet y televisión ,desconocido,2026-10-08 11:40:53+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_001.json,Re: Buenas tardes mí nombre es Yolanda Villarreal Fontalvo me dirijo a ustedes para que por favor por este medio me envíen el Paz y Salvo gracias quedó atenta,desconocido,2026-10-13 15:35:39+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0010.json,Mala prestación del cervicio ,desconocido,2026-10-07 22:50:23+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0011.json,PQR – Intermitencias recurrentes en el servicio de internet y solicitud de ajuste en la facturación,desconocido,2026-10-07 13:10:53+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0012.json,Confirmación de servicio,desconocido,2026-10-06 16:43:24+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0013.json,Re: Yuri ocampo retiro de servicio,desconocido,2026-10-06 16:42:02+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0014.json,Servicio tecnico,desconocido,2026-10-05 23:05:40+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0015.json,Buenas tardes para enviar y confirmar el pago total de este servicio y puedan enviar el paz y salvo gracias,desconocido,2026-10-05 20:07:13+00:00,peticion,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0016.json,Solicitud de contrato,desconocido,2026-10-05 16:03:42+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0017.json,Solicitud de contrato,desconocido,2026-10-05 16:04:52+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0018.json,Solicitud de cancelación de contrato y terminación de los servicios de internet y televisión por cable (parabólica),desconocido,2026-10-03 17:57:07+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0019.json,(sin asunto),desconocido,2026-10-03 12:20:20+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_002.json,(sin asunto),desconocido,2026-10-13 15:05:16+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0020.json,Retiro de servicio,desconocido,2026-10-03 01:01:48+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0021.json,(sin asunto),desconocido,2026-10-03 00:53:24+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0022.json,Yuri ocampo retiro de servicio,desconocido,2026-10-03 00:53:15+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0023.json,Amazon Web Services – Email Address Verification Request in region US East (N. Virginia),desconocido,2026-10-02 21:57:42+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0024.json,"Re: Buenos días , habla con el señor jaime Edwin castellanos Padilla",desconocido,2026-10-01 21:40:23+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0025.json,Fwd: El retiro de servicio internet,desconocido,2026-10-01 20:13:15+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0026.json,Fwd: El retiro de servicio internet,desconocido,2026-10-01 20:11:25+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0027.json,El retiro de servicio internet,desconocido,2026-10-01 20:06:50+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0028.json,(sin asunto),desconocido,2026-10-01 15:51:41+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0029.json,PQR,desconocido,2026-09-30 23:59:21+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_003.json,Fwd: factura,desconocido,2026-10-12 13:33:26+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0030.json,"Buenos días , habla con el señor jaime Edwin castellanos Padilla",desconocido,2026-09-30 16:14:56+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0031.json,Re:,desconocido,2026-09-28 16:17:49+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0032.json,Re:,desconocido,2026-09-28 15:44:38+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0033.json,Re:,desconocido,2026-09-28 15:17:37+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0034.json,(sin asunto),desconocido,2026-09-28 14:19:48+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0035.json,ESTADO DE CUENTA APTO 401 TORRE 11 Conjunto Residencial Pomarrosa Soacha Ciudad Verde,desconocido,2026-09-28 01:24:55+00:00,peticion,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0036.json,Cancelación de internet ,desconocido,2026-09-26 18:48:54+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0037.json,Como es posible q me cobre la mitalld de un mes y ala fecha q es y no me an colocado la reconexión hoy estamos a 25 pague reconexión pague la mitad del mes q según ustedes ladrones yo consumo asta la fecha no han venido a realizar la reconexión son unos estafadores ladrones los voy a demandar yo dinero a ustedes no le voy a seguir regalando,desconocido,2026-09-25 20:50:18+00:00,queja,facturacion,alta,AUTO: etiquetado por Claude Haiku
+correo_0038.json,Re:,desconocido,2026-09-25 17:53:58+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0039.json,Re: CamScanner 22-09-2026 12.17.pdf,desconocido,2026-09-25 17:47:53+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_004.json,Re: RV: Solicitud de cancelación inmediata del servicio de televisión y revisión de tarifa de internet,desconocido,2026-10-11 19:15:11+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0040.json,Re: Solicitud de retiro de tv ya que tengo un combo solo quiero dejar el internet,desconocido,2026-09-25 17:35:10+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0041.json,Re: CamScanner 22-09-2026 12.17.pdf,desconocido,2026-09-25 17:10:52+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0042.json,RE: Solicitud Cancelación de Servicio- Contrato correspondiente a 1023015879 ,desconocido,2026-09-25 14:18:32+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0043.json,(sin asunto),desconocido,2026-09-24 22:47:59+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0044.json,No he podido realizar el pago del internet.,desconocido,2026-09-23 21:03:51+00:00,queja,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0045.json,Solicitud de retiro de tv ya que tengo un combo solo quiero dejar el internet,desconocido,2026-09-23 14:43:21+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0046.json,Cancelación del servicio de parabolica,desconocido,2026-09-23 12:25:10+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0047.json,RV: Solicitud de cancelación inmediata del servicio de televisión y revisión de tarifa de internet,desconocido,2026-09-22 22:33:49+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0048.json,CamScanner 22-09-2026 12.17.pdf,desconocido,2026-09-22 17:29:34+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0049.json,Fwd: Solicitud de no cobro del mes de septiembre de 2026,desconocido,2026-09-22 13:41:12+00:00,peticion,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_005.json,Buenas tardes mí nombre es Yolanda Villarreal Fontalvo me dirijo a ustedes para que por favor por este medio me envíen el Paz y Salvo gracias quedó atenta,desconocido,2026-10-09 20:26:17+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0050.json,Tarifas Marítimas Competitivas de China a Sudamérica | Tiempo de Tránsito Estable y Servicio Profesional,desconocido,2026-09-22 10:02:57+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0051.json,"Re: Asunto: PQR – 25 días sin servicio, cobro sin descuentos, solicitud de cancelación y dificultades para presentar PQRv",desconocido,2026-09-21 19:43:42+00:00,queja,retiro,alta,AUTO: etiquetado por Claude Haiku
+correo_0052.json,Solicitud Cancelación de Servicio- Contrato correspondiente a 1023015879 ,desconocido,2026-09-21 14:33:01+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0053.json,(sin asunto),desconocido,2026-09-19 21:47:11+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0054.json,Re: Solicitud de cancelación del servicio de televisión,desconocido,2026-09-19 17:27:28+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0055.json,Fwd: 900972276;COLOMBIA TELECONET S A S ;TELE957765;01;COLOMBIA TELECONET S A S,desconocido,2026-09-19 14:18:18+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0056.json,Retiro del servicio de parabólica,desconocido,2026-09-18 23:58:03+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0057.json,"Re: Asunto: PQR – 25 días sin servicio, cobro sin descuentos, solicitud de cancelación y dificultades para presentar PQRv",desconocido,2026-09-18 20:45:02+00:00,queja,retiro,alta,AUTO: etiquetado por Claude Haiku
+correo_0058.json,Cancelación servicios,desconocido,2026-09-18 20:00:22+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0059.json,Novedad de comunicación con teleconet,desconocido,2026-09-18 15:42:03+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_006.json,"Re: Asunto: PQR – 25 días sin servicio, cobro sin descuentos, solicitud de cancelación y dificultades para presentar PQRv",desconocido,2026-10-09 16:48:21+00:00,queja,retiro,alta,AUTO: etiquetado por Claude Haiku
+correo_0060.json,(sin asunto),desconocido,2026-09-18 00:39:55+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0061.json,Falla internet,desconocido,2026-09-17 23:21:52+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0062.json,"Asunto: PQR – 25 días sin servicio, cobro sin descuentos, solicitud de cancelación y dificultades para presentar PQRv",desconocido,2026-09-17 19:57:08+00:00,queja,retiro,alta,AUTO: etiquetado por Claude Haiku
+correo_0063.json,Falla de Internet,desconocido,2026-09-17 17:19:32+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0064.json,Queja por la atención al cliente,desconocido,2026-09-17 18:03:45+00:00,queja,otro,media,AUTO: etiquetado por Claude Haiku
+correo_0065.json,Solicitud de aclaración sobre cobro en factura de televisión,desconocido,2026-09-17 01:18:16+00:00,peticion,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0066.json,Solicitud de cancelación definitiva del servicio de televisión por parabólica,desconocido,2026-09-17 00:14:00+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0067.json,Solicitud de cancelación del servicio de televisión,desconocido,2026-09-16 20:39:08+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0068.json,(sin asunto),desconocido,2026-09-16 13:54:17+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0069.json,(sin asunto),desconocido,2026-09-15 22:28:42+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_007.json,Cartas de retiro de Internet y televisión ,desconocido,2026-10-08 11:40:53+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0070.json,Re: Buenas tardes,desconocido,2026-09-15 19:31:05+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0071.json,(sin asunto),desconocido,2026-09-15 13:57:23+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0072.json,To teleconet_s.a.s: Deliver Superior Internet Services with Carrier-Grade FTTH Components Manufactured by WanZhan,desconocido,2026-09-15 02:43:28+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0073.json,CANCELACIÓN DE SERVICIO DE TV,desconocido,2026-09-14 23:21:18+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0074.json,CANCELACIÓN DE SERVICIO DE TV,desconocido,2026-09-14 23:19:17+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0075.json,Ajuste factura,desconocido,2026-09-14 12:19:05+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0076.json,Ya se hizo el pago requerido y sigo sin Internet,desconocido,2026-09-13 06:26:26+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0077.json,Retiro,desconocido,2026-09-12 17:10:07+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0078.json,RETIRO DE SERVICIOS TV.,desconocido,2026-09-12 05:40:49+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0079.json,Re: QUEJA,desconocido,2026-09-11 18:23:19+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_008.json,Mala prestación del cervicio ,desconocido,2026-10-07 22:50:23+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0080.json,Re: QUEJA,desconocido,2026-09-11 16:14:02+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0081.json,Fw: PQR,desconocido,2026-09-11 16:08:25+00:00,otro,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0082.json,Fw: PQR reclamación por pago realizado ,desconocido,2026-09-11 15:46:19+00:00,queja,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0083.json,Re: retiro de Servicio de tv,desconocido,2026-09-10 21:44:32+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0084.json,Re:,desconocido,2026-09-10 20:05:04+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0085.json,Re: QUEJA,desconocido,2026-09-10 19:39:14+00:00,otro,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0086.json,Cual es la fecha límite de pago de TV e internet,desconocido,2026-09-10 15:51:30+00:00,peticion,facturacion,baja,AUTO: etiquetado por Claude Haiku
+correo_0087.json,Hola para consultar cómo puedo agregar mi canal en su compañía se llama salsagordatelevison para agregarnos en su plataforma https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8,desconocido,2026-09-10 15:02:23+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0088.json,(sin asunto),desconocido,2026-09-09 21:52:22+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0089.json,PQR suspensión del servicio ,desconocido,2026-09-09 19:09:20+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_009.json,PQR – Intermitencias recurrentes en el servicio de internet y solicitud de ajuste en la facturación,desconocido,2026-10-07 13:10:53+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0090.json,retiro de Servicio de tv,desconocido,2026-09-09 16:57:50+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0091.json,QUEJA,desconocido,2026-09-08 23:07:13+00:00,queja,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0092.json,(sin asunto),desconocido,2026-09-08 23:04:11+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0093.json,Solicitud de cancelación de servicio de internet. ,desconocido,2026-09-08 22:48:38+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0094.json,Re: Urgente,desconocido,2026-09-08 19:26:56+00:00,otro,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0095.json,(sin asunto),desconocido,2026-09-08 21:10:00+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0096.json,Cancelación servicio de internet,desconocido,2026-09-08 15:34:46+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0097.json,"Re: PQR formal – Fallas reiteradas del servicio de internet, deficiente atención y solicitud de compensación",desconocido,2026-09-08 15:06:21+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0098.json,Solicitud de cambio de titularidad del servicio de internet y reporte de falta de servicio - Lady Johanna Bonilla Pérez,desconocido,2026-09-08 00:29:03+00:00,peticion,cambio_titular,media,AUTO: etiquetado por Claude Haiku
+correo_0099.json,Solicitud de cambio de titularidad del servicio de internet y reporte de falta de servicio - Lady Johanna Bonilla Pérez,desconocido,2026-09-08 00:25:47+00:00,peticion,cambio_titular,media,AUTO: etiquetado por Claude Haiku
+correo_010.json,Confirmación de servicio,desconocido,2026-10-06 16:43:24+00:00,informativo,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0100.json,(sin asunto),desconocido,2026-09-07 19:55:26+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0101.json,Re:,desconocido,2026-09-07 15:49:05+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0102.json,Urgente,desconocido,2026-09-07 00:35:45+00:00,otro,sin_info,alta,AUTO: etiquetado por Claude Haiku
+correo_0103.json,Solicitud de cancelación del servicio de Internet por interrupción prolongada,desconocido,2026-09-06 21:51:09+00:00,peticion,retiro,alta,AUTO: etiquetado por Claude Haiku
+correo_0104.json,Solicitud de cancelación del servicio de Televisión por interrupción prolongada,desconocido,2026-09-06 21:50:37+00:00,peticion,retiro,alta,AUTO: etiquetado por Claude Haiku
+correo_0105.json,(sin asunto),desconocido,2026-09-06 17:05:39+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0106.json,Soporte técnico,desconocido,2026-09-06 00:21:28+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0107.json,(sin asunto),desconocido,2026-09-05 23:45:24+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0108.json,(sin asunto),desconocido,2026-09-05 19:23:05+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0109.json,(sin asunto),desconocido,2026-09-03 23:47:01+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_011.json,Re: Yuri ocampo retiro de servicio,desconocido,2026-10-06 16:42:02+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0110.json,(sin asunto),desconocido,2026-09-03 13:38:41+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0111.json,Fwd: Queja por intermitencia y deficiente prestación del servicio de internet,desconocido,2026-09-02 20:56:21+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0112.json,Hola para consultar cómo puedo agregar mi canal en su compañía se llama salsagordatelevison para agregarnos en su plataforma https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8,desconocido,2026-09-01 16:32:27+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0113.json,Hola para consultar cómo puedo agregar mi canal en su compañía se llama salsagordatelevison para agregarnos en su plataforma https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8,desconocido,2026-09-01 16:32:00+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0114.json,Anulación carta de retiro,desconocido,2026-09-01 14:03:19+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0115.json,(sin asunto),desconocido,2026-09-01 13:27:46+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0116.json,Re: Insiste falla internet,desconocido,2026-09-01 12:05:17+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0117.json,PQR – Interrupción del servicio de internet y televisión y afectación laboral,desconocido,2026-09-01 01:22:08+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0118.json,"PQR formal – Fallas reiteradas del servicio de internet, deficiente atención y solicitud de compensación",desconocido,2026-09-01 00:54:34+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0119.json,SOLICITUD INFORMACIÓN DEL SERVICIO DE INTERNET,desconocido,2026-08-29 15:59:07+00:00,peticion,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_012.json,Servicio tecnico,desconocido,2026-10-05 23:05:40+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0120.json,(sin asunto),desconocido,2026-08-28 23:31:57+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0121.json,DERECHO DE PETICION,desconocido,2026-08-28 15:53:05+00:00,otro,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0122.json,Buenas tardes,desconocido,2026-08-27 20:58:04+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0123.json,Estoy compartiendo 'carta de cancelación servicio de internet 27 de agosto,desconocido,2026-08-27 18:32:25+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0124.json,(sin asunto),desconocido,2026-08-27 18:10:30+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0125.json,Re: Pago suscripción televisión e internet,desconocido,2026-08-26 21:04:12+00:00,queja,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0126.json,(sin asunto),desconocido,2026-08-26 20:58:21+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0127.json,Restablecer servicio,desconocido,2026-08-26 17:29:14+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0128.json,Pago suscripción televisión e internet,desconocido,2026-08-26 15:28:59+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0129.json,Re: Insiste falla internet,desconocido,2026-08-26 14:50:25+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_013.json,Buenas tardes para enviar y confirmar el pago total de este servicio y puedan enviar el paz y salvo gracias,desconocido,2026-10-05 20:07:13+00:00,peticion,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0130.json,Re: Suspensión del servicio de televisión de sistema antiguo FTTC ,desconocido,2026-08-24 21:10:54+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0131.json,(sin asunto),desconocido,2026-08-21 14:34:39+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0132.json,Actualización de datos,desconocido,2026-08-20 16:45:23+00:00,peticion,actualizacion_datos,baja,AUTO: etiquetado por Claude Haiku
+correo_0133.json,To teleconet_s.a.s: High-Performance FTTH Solutions to Support Your Network Infrastructure Modernization,desconocido,2026-08-20 03:39:07+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0134.json,Buenas noches mando este mensaje por que se me Fue el internet hace más de 4 horas y no me a llegado la señal todavía,desconocido,2026-08-20 01:08:10+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0135.json,Problema en la conexión de Internet,desconocido,2026-08-19 22:56:48+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0136.json,ADJUNTO COMPROBANTE DE ENTREGA DE EQUIPOS – SOLICITUD DE PAZ Y SALVO DEFINITIVO (CONTRATO N° 6063416),desconocido,2026-08-19 22:27:39+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0137.json,*Asunto: Solicitud de cancelación de servicio de Televisión*,desconocido,2026-08-18 17:53:43+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0138.json,Actualizar datos,desconocido,2026-08-18 15:33:21+00:00,peticion,actualizacion_datos,baja,AUTO: etiquetado por Claude Haiku
+correo_0139.json,Re: Suspensión del servicio de televisión de sistema antiguo FTTC ,desconocido,2026-08-18 14:29:30+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_014.json,Solicitud de contrato,desconocido,2026-10-05 16:03:42+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0140.json,Re: Insiste falla internet,desconocido,2026-08-18 00:16:21+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0141.json,Re: solicitud de soporte técnico,desconocido,2026-08-16 02:57:26+00:00,peticion,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0142.json,Suspensión del servicio de televisión de sistema antiguo FTTC ,desconocido,2026-08-15 19:05:05+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0143.json,(sin asunto),desconocido,2026-08-14 22:01:25+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0144.json,PQR - SOLICITUD DE TERMINACIÓN DE CONTRATO N° 6063416 POR FALTA DE COBERTURA,desconocido,2026-08-13 22:34:01+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0145.json,Re:,desconocido,2026-08-13 15:50:45+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0146.json,Re:,desconocido,2026-08-13 15:26:17+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0147.json,Re:,desconocido,2026-08-13 15:23:35+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0148.json,Re:,desconocido,2026-08-13 13:26:43+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0149.json,Re:,desconocido,2026-08-13 13:26:14+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_015.json,Solicitud de contrato,desconocido,2026-10-05 16:04:52+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0150.json,Re: Retiro de servicios,desconocido,2026-08-13 01:52:26+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0151.json,PQR – Reclamo por suspensión de servicio previamente pagado,desconocido,2026-08-12 21:57:28+00:00,queja,facturacion,alta,AUTO: etiquetado por Claude Haiku
+correo_0152.json,(sin asunto),desconocido,2026-08-12 20:57:48+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0153.json,Fwd: Fwd: Fwd: Actualización de datos,desconocido,2026-08-12 17:09:22+00:00,peticion,actualizacion_datos,baja,AUTO: etiquetado por Claude Haiku
+correo_0154.json,Re: PAZ Y SALVO RETIRO 12 DE AGOSTO 2026,desconocido,2026-08-12 16:52:39+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0155.json,Fwd: Fwd: Actualización de datos,desconocido,2026-08-12 16:46:34+00:00,peticion,actualizacion_datos,baja,AUTO: etiquetado por Claude Haiku
+correo_0156.json,Fwd: Actualización de datos,desconocido,2026-08-12 16:38:57+00:00,peticion,actualizacion_datos,media,AUTO: etiquetado por Claude Haiku
+correo_0157.json,Actualización de datos,desconocido,2026-08-12 14:23:40+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0158.json,(sin asunto),desconocido,2026-08-11 19:44:24+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0159.json,Solicitud de cancelación de servicio de Internet y T -PQR,desconocido,2026-08-11 14:03:28+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_016.json,Solicitud de cancelación de contrato y terminación de los servicios de internet y televisión por cable (parabólica),desconocido,2026-10-03 17:57:07+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0160.json,Re: PESIMO SERVICIO,desconocido,2026-08-11 02:57:37+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0161.json,Re: Documento de luis12alberto perez,desconocido,2026-08-10 22:42:08+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0162.json,RV: PQR MARCELA CASTILLO,desconocido,2026-08-10 16:40:18+00:00,otro,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0163.json,PQR MARCELA CASTILLO,desconocido,2026-08-10 16:00:37+00:00,otro,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0164.json,Re: Documento de luis12alberto perez,desconocido,2026-08-10 01:08:22+00:00,otro,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0165.json,Documento de luis12alberto perez,desconocido,2026-08-10 01:02:32+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0166.json,Documento de luis12alberto perez,desconocido,2026-08-10 01:02:10+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0167.json,Retiro de servicios,desconocido,2026-08-09 20:20:10+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0168.json,retiro de servicios,desconocido,2026-08-09 20:11:58+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0169.json,Actualización de Datos usuario,desconocido,2026-08-07 17:08:42+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_017.json,(sin asunto),desconocido,2026-10-03 12:20:20+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0170.json,Re:,desconocido,2026-08-06 21:03:51+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0171.json,Re:,desconocido,2026-08-05 18:59:12+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0172.json,Re:,desconocido,2026-08-05 15:27:59+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0173.json,Re: Documento de luis12alberto perez,desconocido,2026-08-05 01:32:46+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0174.json,(sin asunto),desconocido,2026-08-03 22:32:01+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0175.json,(sin asunto),desconocido,2026-08-04 20:34:16+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0176.json,Re:,desconocido,2026-08-04 19:33:44+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0177.json,(sin asunto),desconocido,2026-08-04 16:56:09+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0178.json,(sin asunto),desconocido,2026-08-04 13:05:34+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0179.json,(sin asunto),desconocido,2026-08-03 21:05:00+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_018.json,Retiro de servicio,desconocido,2026-10-03 01:01:48+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0180.json,Reclamo por cobro,desconocido,2026-08-03 20:21:59+00:00,queja,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0181.json,Muchas fallas en la señal de televisión en estos últimos 15 días,desconocido,2026-08-03 20:16:54+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0182.json,(sin asunto),desconocido,2026-08-03 18:19:51+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0183.json,Cablemás ,desconocido,2026-08-03 15:26:17+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0184.json,(sin asunto),desconocido,2026-08-03 15:07:53+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0185.json,Insiste falla internet,desconocido,2026-08-03 03:17:07+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0186.json,Documento de luis12alberto perez,desconocido,2026-07-31 02:03:10+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0187.json,Cancelación del servicio sin cobro por retiro anticipado,desconocido,2026-07-29 20:42:34+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0188.json,Derecho de petición,desconocido,2026-07-29 17:16:30+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0189.json,PESIMO SERVICIO,desconocido,2026-07-29 16:40:23+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_019.json,(sin asunto),desconocido,2026-10-03 00:53:24+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0190.json,Fwd: Cancelación de servicio,desconocido,2026-07-28 20:07:15+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0191.json,(sin asunto),desconocido,2026-07-28 20:04:58+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0192.json,Fwd: Cancelación de servicio,desconocido,2026-07-28 20:04:37+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0193.json,Re: *ASUNTO: RECLAMO POR COBRO NO RECONOCIDO - DEVOLUCIÓN DE MÓDEM* >,desconocido,2026-07-28 13:14:44+00:00,queja,facturacion,alta,AUTO: etiquetado por Claude Haiku
+correo_0194.json,Solicitud actualizando de dato,desconocido,2026-07-26 16:30:17+00:00,peticion,actualizacion_datos,baja,AUTO: etiquetado por Claude Haiku
+correo_0195.json,Actualización datos,desconocido,2026-07-23 20:51:55+00:00,peticion,actualizacion_datos,baja,AUTO: etiquetado por Claude Haiku
+correo_0196.json,Re: Solicitud de información,desconocido,2026-07-23 15:23:44+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0197.json,Soporte técnico,desconocido,2026-07-23 13:57:14+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0198.json,Solicitud de información,desconocido,2026-07-22 19:41:05+00:00,peticion,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0199.json,Re: DERECHO DE PETICIÓN,desconocido,2026-07-22 18:16:37+00:00,peticion,sin_info,alta,AUTO: etiquetado por Claude Haiku
+correo_020.json,Yuri ocampo retiro de servicio,desconocido,2026-10-03 00:53:15+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0200.json,PROBLEMA TÉCNICO,desconocido,2026-07-22 17:24:56+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0201.json,Re: DERECHO DE PETICIÓN,desconocido,2026-07-22 16:00:38+00:00,peticion,sin_info,alta,AUTO: etiquetado por Claude Haiku
+correo_0202.json,(sin asunto),desconocido,2026-07-22 15:34:45+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0203.json,(sin asunto),desconocido,2026-07-22 15:33:55+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0204.json,(sin asunto),desconocido,2026-07-22 15:08:23+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0205.json,DERECHO DE PETICIÓN,desconocido,2026-07-22 14:04:07+00:00,otro,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0206.json,To teleconet_s.a.s: Deliver Faster Internet Access with Scalable and Durable FTTH Components from WanZhan,desconocido,2026-07-22 03:15:17+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0207.json,Radicación queja,desconocido,2026-07-21 22:47:29+00:00,queja,otro,media,AUTO: etiquetado por Claude Haiku
+correo_0208.json,Re:,desconocido,2026-07-21 18:23:56+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0209.json,Re:,desconocido,2026-07-21 17:58:34+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_021.json,Amazon Web Services – Email Address Verification Request in region US East (N. Virginia),desconocido,2026-10-02 21:57:42+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0210.json,*ASUNTO: RECLAMO POR COBRO NO RECONOCIDO - DEVOLUCIÓN DE MÓDEM* >,desconocido,2026-07-21 16:56:27+00:00,queja,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0211.json,Paz y salvo,desconocido,2026-07-21 16:43:04+00:00,informativo,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0212.json,(sin asunto),desconocido,2026-07-18 19:50:12+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0213.json,Re: solicitud de soporte técnico,desconocido,2026-07-18 16:32:45+00:00,peticion,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0214.json,solicitud de soporte técnico,desconocido,2026-07-18 01:01:55+00:00,peticion,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0215.json,Re: Asunto: Derecho de petición – Solicitud de copia de contrato y comunicaciones,desconocido,2026-07-14 17:11:10+00:00,peticion,sin_info,alta,AUTO: etiquetado por Claude Haiku
+correo_0216.json,Re: Solicitud retiró de servicio teleconet y cablemas,desconocido,2026-07-14 16:17:24+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0217.json,Solicitud de desvinculación de número telefónico,desconocido,2026-07-14 14:58:06+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0218.json,Re: Cancelación contrato SD002689,desconocido,2026-07-10 18:00:01+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0219.json,Re: Cancelación contrato SD002689,desconocido,2026-07-10 17:43:42+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_022.json,"Re: Buenos días , habla con el señor jaime Edwin castellanos Padilla",desconocido,2026-10-01 21:40:23+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0220.json,Solicitud de cambio de titularidad de servicios de internet y parabólica,desconocido,2026-07-10 16:13:38+00:00,peticion,cambio_titular,media,AUTO: etiquetado por Claude Haiku
+correo_0221.json,Cancelación contrato SD002689,desconocido,2026-07-10 14:41:51+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0222.json,Solicitud cancelación servicios internet ,desconocido,2026-07-09 12:10:30+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0223.json,Re: Asunto: Derecho de petición – Solicitud de copia de contrato y comunicaciones,desconocido,2026-07-08 15:18:34+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0224.json,Re: Asunto: Derecho de petición – Solicitud de copia de contrato y comunicaciones,desconocido,2026-07-08 00:56:39+00:00,peticion,sin_info,alta,AUTO: etiquetado por Claude Haiku
+correo_0225.json,Reclamación ala entidad,desconocido,2026-07-07 22:29:32+00:00,queja,otro,media,AUTO: etiquetado por Claude Haiku
+correo_0226.json,(sin asunto),desconocido,2026-07-06 23:50:45+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0227.json,Felicitaciones por su atencion,desconocido,2026-07-06 15:04:13+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0228.json,(sin asunto),desconocido,2026-07-06 08:47:47+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0229.json,(sin asunto),desconocido,2026-07-05 14:13:54+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_023.json,Fwd: El retiro de servicio internet,desconocido,2026-10-01 20:13:15+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0230.json,Solicitud retiró de servicio teleconet y cablemas,desconocido,2026-07-04 19:23:49+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0231.json,Solicitud de cancelación del servicio y reclamación por deficiente instalación,desconocido,2026-07-04 14:55:01+00:00,queja,retiro,alta,AUTO: etiquetado por Claude Haiku
+correo_0232.json,Queja del mal servicio,desconocido,2026-07-03 18:08:17+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0233.json,PQR – Reclamación por cobro injustificado de módem y solicitud de restablecimiento del servicio,desconocido,2026-07-03 17:03:15+00:00,queja,facturacion,alta,AUTO: etiquetado por Claude Haiku
+correo_0234.json,Certificado de plan de internet,desconocido,2026-07-02 01:00:17+00:00,peticion,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0235.json,SOLICITUD CANCELACION DE SERVICIO,desconocido,2026-07-01 17:23:54+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0236.json,(sin asunto),desconocido,2026-07-01 00:35:52+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0237.json,Sin internet,desconocido,2026-06-28 15:03:53+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0238.json,Re:,desconocido,2026-06-27 20:55:25+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0239.json,Si internet,desconocido,2026-06-27 03:28:25+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_024.json,Fwd: El retiro de servicio internet,desconocido,2026-10-01 20:11:25+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0240.json,Solicitud de retiro del servicio de televisión y permanencia del servicio de internet,desconocido,2026-06-26 22:39:22+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0241.json,Presunto cambio de un billete falso,desconocido,2026-06-26 14:33:30+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0242.json,Buenas tardes estoy a paz y salvo y no tengo internet ni parabolica sera que ustedes me pueden ayudar,desconocido,2026-06-26 02:40:02+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0243.json,To teleconet_s.a.s: Potencie su infraestructura de telecomunicaciones con productos FTTH confiables de WanZhan.,desconocido,2026-06-26 02:24:01+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0244.json,Re:,desconocido,2026-06-25 22:23:24+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0245.json,Re:,desconocido,2026-06-25 22:22:08+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0246.json,Actualización de datos,desconocido,2026-06-25 21:47:59+00:00,peticion,actualizacion_datos,baja,AUTO: etiquetado por Claude Haiku
+correo_0247.json,(sin asunto),desconocido,2026-06-25 19:50:39+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0248.json,Re: Suspender servicio de internet,desconocido,2026-06-24 22:52:03+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0249.json,Re: Suspender servicio de internet,desconocido,2026-06-24 22:45:24+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_025.json,El retiro de servicio internet,desconocido,2026-10-01 20:06:50+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0250.json,Re: Suspender servicio de internet,desconocido,2026-06-24 22:40:47+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0251.json,"Hay dice 25 no 10 , porfavor suspender el servicio gracias",desconocido,2026-06-24 22:32:33+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0252.json,Re: Suspender servicio de internet,desconocido,2026-06-24 22:29:33+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0253.json,Re: Suspender servicio de internet,desconocido,2026-06-24 22:20:00+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0254.json,Re: Suspender servicio de internet,desconocido,2026-06-24 22:07:33+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0255.json,Suspender servicio de internet,desconocido,2026-06-24 21:54:51+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0256.json,(sin asunto),desconocido,2026-06-24 20:16:48+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0257.json,(sin asunto),desconocido,2026-06-24 02:59:27+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0258.json,Fallo señal en pleno partido de fútbol,desconocido,2026-06-24 02:58:28+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0259.json,(sin asunto),desconocido,2026-06-24 02:57:09+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_026.json,(sin asunto),desconocido,2026-10-01 15:51:41+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0260.json,Re: Fwd: No me pagaron,desconocido,2026-06-23 15:06:17+00:00,queja,facturacion,alta,AUTO: etiquetado por Claude Haiku
+correo_0261.json,Re: Sin Internet 6 días ,desconocido,2026-06-22 23:17:13+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0262.json,Re: Sin Internet 6 días ,desconocido,2026-06-22 22:59:01+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0263.json,Re: Sin Internet 6 días ,desconocido,2026-06-22 22:56:27+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0264.json,Re: Sin Internet 6 días ,desconocido,2026-06-22 22:54:34+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0265.json,Fwd: No me pagaron,desconocido,2026-06-22 17:41:21+00:00,queja,facturacion,alta,AUTO: etiquetado por Claude Haiku
+correo_0266.json,Captura y registros,desconocido,2026-06-21 13:11:46+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0267.json,Sin Internet 6 días ,desconocido,2026-06-21 12:50:34+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0268.json,SOLICITUD DE RETIRO DE SERVICIO DE TELEVISION,desconocido,2026-06-20 00:32:52+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0269.json,Asunto revisar mis pagos,desconocido,2026-06-18 17:56:51+00:00,peticion,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_027.json,PQR,desconocido,2026-09-30 23:59:21+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0270.json,(sin asunto),desconocido,2026-06-17 17:19:37+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0271.json,(sin asunto),desconocido,2026-06-17 12:02:06+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0272.json,Asunto: Derecho de petición – Solicitud de copia de contrato y comunicaciones,desconocido,2026-06-16 20:28:08+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0273.json,Pagos del mes de mayo y junio,desconocido,2026-06-16 18:03:37+00:00,queja,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0274.json,(sin asunto),desconocido,2026-06-16 15:20:54+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0275.json,Suspensión del servicio por cambio de dirección,desconocido,2026-06-10 18:28:20+00:00,peticion,actualizacion_datos,media,AUTO: etiquetado por Claude Haiku
+correo_0276.json,Re: SIN SERVICIO DE INTERNET PARABOLICA,desconocido,2026-06-10 18:18:35+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0277.json,SIN SERVICIO DE INTERNET PARABOLICA,desconocido,2026-06-10 18:16:00+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0278.json,Re: Cambio de clave,desconocido,2026-06-10 02:02:18+00:00,peticion,actualizacion_datos,media,AUTO: etiquetado por Claude Haiku
+correo_0279.json,Cancelación de los servicios prestados de internet y otros,desconocido,2026-06-09 22:50:09+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_028.json,"Buenos días , habla con el señor jaime Edwin castellanos Padilla",desconocido,2026-09-30 16:14:56+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0280.json,Re:,desconocido,2026-06-09 20:31:13+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0281.json,QR,desconocido,2026-06-09 16:02:04+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0282.json,Cambio de clave,desconocido,2026-06-06 17:41:50+00:00,peticion,actualizacion_datos,media,AUTO: etiquetado por Claude Haiku
+correo_0283.json,Novedad,desconocido,2026-06-06 00:11:49+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0284.json,(sin asunto),desconocido,2026-06-05 23:56:23+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0285.json,Retiro suscripción TV,desconocido,2026-06-05 23:24:23+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0286.json,RESPUESTA A RADICACION ENTRADA No. 2026710567,desconocido,2026-06-05 20:46:05+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0287.json,RESPUESTA A RADICACION ENTRADA No. 2026710567,desconocido,2026-06-05 16:10:33+00:00,informativo,informativo,media,AUTO: etiquetado por Claude Haiku
+correo_0288.json,Re: Radicación queja,desconocido,2026-06-05 01:45:00+00:00,queja,informativo,media,AUTO: etiquetado por Claude Haiku
+correo_0289.json,RETIRO,desconocido,2026-06-04 22:11:24+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_029.json,Re:,desconocido,2026-09-28 16:17:49+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0290.json,Cancelación del servicio sin cobro por retiro anticipado,desconocido,2026-06-04 14:58:15+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0291.json,To teleconet_s.a.s: Support High-Speed Residential Connectivity with the F670L GPON ONU Platform,desconocido,2026-06-04 02:43:10+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0292.json,Radicación queja,desconocido,2026-06-04 01:26:11+00:00,queja,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0293.json,Necesito respuesta del servicio ya q lo suspendieron,desconocido,2026-06-03 19:10:40+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0294.json,Re: SOLICITUD CANCELACIÓN CABLEMAS,desconocido,2026-06-03 18:19:29+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0295.json,Re:,desconocido,2026-06-02 21:31:37+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0296.json,PQRS | SOLICITUD DE HABILITACION Y NO BLOQUEO DE PAGINAS WEB,desconocido,2026-06-02 18:32:33+00:00,peticion,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0297.json,Re:,desconocido,2026-06-02 17:26:24+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0298.json,SOLICITUD PAZ Y SALVO,desconocido,2026-06-02 16:33:47+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0299.json,You've received a Business Manager partner request,desconocido,2026-05-31 22:31:47+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_030.json,Re:,desconocido,2026-09-28 15:44:38+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0300.json,Re: SOLICITUD CANCELACIÓN CABLEMAS,desconocido,2026-05-31 21:20:22+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0301.json,(sin asunto),desconocido,2026-05-30 17:02:26+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0302.json,(sin asunto),desconocido,2026-05-30 17:00:12+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0303.json,Re: RETIRO DE SERVICIO,desconocido,2026-05-30 12:38:21+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0304.json,"Buenas tardes Me comunico con ustedes porque actualmente me retiraron el cable del servicio y me informaron que será cambiado a fibra óptica. Quisiera solicitar información sobre cuándo realizarán la instalación y cuánto tiempo tardará el proceso, ya que necesito el servicio funcionando lo antes posible. Agradezco su atención y quedo atenta a su respuesta. Saludos cordiales, Nombre Agustín Ramón Suarez Lopez PPT 6746708",desconocido,2026-05-28 21:26:32+00:00,peticion,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0305.json,(sin asunto),desconocido,2026-05-28 21:25:33+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0306.json,(sin asunto),desconocido,2026-05-28 21:13:40+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0307.json,Re: Solicitud de cancelación del servicio televisión cablemás,desconocido,2026-05-28 00:41:39+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0308.json,Re:,desconocido,2026-05-27 20:32:48+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0309.json,DERECHO DE PETICIÓN POR FALLAS REITERADAS DE INTERNET Y SILENCIO ADMINISTRATIVO,desconocido,2026-05-27 20:17:31+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_031.json,Re:,desconocido,2026-09-28 15:17:37+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0310.json,(sin asunto),desconocido,2026-05-26 17:01:57+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0311.json,Fwd: Solicitud de paz y salvo,desconocido,2026-05-26 14:41:52+00:00,peticion,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0312.json,Fw: Actualizar datos,desconocido,2026-05-26 14:06:00+00:00,peticion,actualizacion_datos,baja,AUTO: etiquetado por Claude Haiku
+correo_0313.json,Solicitud de Retiro - Paz y Salvo,desconocido,2026-05-25 21:20:05+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0314.json,Actualizar datos,desconocido,2026-05-25 19:04:04+00:00,peticion,actualizacion_datos,baja,AUTO: etiquetado por Claude Haiku
+correo_0315.json,Solicitud de paz y salvo,desconocido,2026-05-25 18:04:17+00:00,peticion,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0316.json,Re: Reclamo en atención,desconocido,2026-05-25 16:35:31+00:00,queja,otro,media,AUTO: etiquetado por Claude Haiku
+correo_0317.json,Re: Reclamo en atención,desconocido,2026-05-25 16:34:03+00:00,queja,otro,media,AUTO: etiquetado por Claude Haiku
+correo_0318.json,Fwd: Solicitud de paz y Salvo,desconocido,2026-05-25 13:15:26+00:00,peticion,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0319.json,Solicitud de actualización de estado de cuenta y reporte de pagos - CC 1073719486 ,desconocido,2026-05-23 19:14:15+00:00,peticion,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_032.json,(sin asunto),desconocido,2026-09-28 14:19:48+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0320.json,Factura 1073675122 Óscar Daniel guayabo,desconocido,2026-05-23 18:49:25+00:00,queja,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0321.json,RETIRO DE SERVICIO,desconocido,2026-05-23 15:04:09+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0322.json,RETIRO DE SERVICIO,desconocido,2026-05-23 14:57:10+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0323.json,Fwd: Para cambiar la clave de mi internet por fa,desconocido,2026-05-23 14:56:18+00:00,peticion,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0324.json,Para cambiar la clave de mi internet por fa,desconocido,2026-05-23 14:53:57+00:00,peticion,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0325.json,Solicitud de cancelación del servicio televisión cablemás,desconocido,2026-05-22 04:03:06+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0326.json,To teleconet_s.a.s：Strengthen Last-Mile Connectivity with Tested FTTH Installation Equipment,desconocido,2026-05-22 03:35:05+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0327.json,DERECHO DE PETICION RETIRO,desconocido,2026-05-21 17:35:50+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0328.json,(sin asunto),desconocido,2026-05-20 00:57:34+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0329.json,"Inconformidad con el servicio prestado,en la oficina principal",desconocido,2026-05-16 22:28:55+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_033.json,ESTADO DE CUENTA APTO 401 TORRE 11 Conjunto Residencial Pomarrosa Soacha Ciudad Verde,desconocido,2026-09-28 01:24:55+00:00,peticion,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0330.json,Reclamo en atención,desconocido,2026-05-16 22:26:00+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0331.json,Solicitud de cambio de IP,desconocido,2026-05-15 22:05:11+00:00,peticion,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0332.json,(sin asunto),desconocido,2026-05-15 19:11:21+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0333.json,SOLICITUD CANCELACIÓN CABLEMAS,desconocido,2026-05-15 16:08:23+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0334.json,(sin asunto),desconocido,2026-05-14 21:04:24+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0335.json,You've received a Business Manager partner request,desconocido,2026-05-14 19:51:28+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0336.json,Corrección de datos Sandra alonso,desconocido,2026-05-13 20:03:31+00:00,peticion,actualizacion_datos,media,AUTO: etiquetado por Claude Haiku
+correo_0337.json,You've received a Business Manager partner request,desconocido,2026-05-13 19:33:10+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0338.json,You've received a Business Manager partner request,desconocido,2026-05-13 15:32:22+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0339.json,Aumento en la factura,desconocido,2026-05-12 11:11:31+00:00,queja,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_034.json,Cancelación de internet ,desconocido,2026-09-26 18:48:54+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0340.json,Fwd: Queja - Derecho de Petición,desconocido,2026-05-08 21:42:46+00:00,queja,otro,alta,AUTO: etiquetado por Claude Haiku
+correo_0341.json,CERTIFICADO RETE,desconocido,2026-05-08 17:08:43+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0342.json,Re: Cancelación de internet ,desconocido,2026-05-08 11:52:34+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0343.json,"To teleconet_s.a.s: Enable Seamless FTTH Rollouts with Pre-Tested OLT Gateways, Multi-Service ONUs, and Field-Ready Accessories",desconocido,2026-05-08 03:05:48+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0344.json,Solicitud de soporte por falla,desconocido,2026-05-07 14:43:21+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0345.json,(sin asunto),desconocido,2026-05-06 20:01:44+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0346.json,(sin asunto),desconocido,2026-05-06 20:05:26+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0347.json,(sin asunto),desconocido,2026-05-06 19:49:31+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0348.json,Falla en el internet por un permiso,desconocido,2026-05-06 13:10:20+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0349.json,Falla con una página,desconocido,2026-05-06 13:07:38+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_035.json,Como es posible q me cobre la mitalld de un mes y ala fecha q es y no me an colocado la reconexión hoy estamos a 25 pague reconexión pague la mitad del mes q según ustedes ladrones yo consumo asta la fecha no han venido a realizar la reconexión son unos estafadores ladrones los voy a demandar yo dinero a ustedes no le voy a seguir regalando,desconocido,2026-09-25 20:50:18+00:00,queja,facturacion,alta,AUTO: etiquetado por Claude Haiku
+correo_0350.json,(sin asunto),desconocido,2026-05-04 15:22:19+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0351.json,No tenemos internet y tampoco contestan el chat,desconocido,2026-05-04 14:55:44+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0352.json,Cancelación de internet ,desconocido,2026-05-04 12:34:07+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0353.json,Cambio de periodo de corte,desconocido,2026-05-03 15:10:06+00:00,peticion,actualizacion_datos,media,AUTO: etiquetado por Claude Haiku
+correo_0354.json,(sin asunto),desconocido,2026-05-02 22:59:02+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0355.json,Ola estoy sin Internet y ya paguee servicio me falta la reconexion pero no se porque medio de pago es me colaboran alguien al chat q conteste ningún chat contesta y sigo sin Internet y ya pague el mes q mala atención cc 1083433927,desconocido,2026-05-02 22:24:40+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0356.json,Ola el chat no contesta,desconocido,2026-05-02 21:18:32+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0357.json,(sin asunto),desconocido,2026-05-02 20:59:26+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0358.json,Cancelación de Television,desconocido,2026-05-01 18:56:03+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0359.json,Solicitud,desconocido,2026-05-01 18:33:56+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_036.json,Re:,desconocido,2026-09-25 17:53:58+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0360.json,Fwd: Inconformidad,desconocido,2026-04-30 13:26:53+00:00,queja,otro,media,AUTO: etiquetado por Claude Haiku
+correo_0361.json,Historial de pago,desconocido,2026-04-30 00:19:57+00:00,peticion,facturacion,baja,AUTO: etiquetado por Claude Haiku
+correo_0362.json,¿Cómo encontrar las principales fábricas de origen en la industria? Aquí: Tangshan ZhengCheng electric Co. ltd.,desconocido,2026-04-27 17:11:51+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0363.json,Solicitud de cancelación de servicio ,desconocido,2026-04-24 17:15:01+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0364.json,Solicitud de cancelación de servicio ,desconocido,2026-04-24 17:11:30+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0365.json,Re: DERECHO DE PETICIÓN,desconocido,2026-04-23 20:11:33+00:00,peticion,sin_info,alta,AUTO: etiquetado por Claude Haiku
+correo_0366.json,Re: Cambio de datos,desconocido,2026-04-22 15:38:20+00:00,peticion,actualizacion_datos,media,AUTO: etiquetado por Claude Haiku
+correo_0367.json,Cancelación servicio ,desconocido,2026-04-22 01:58:09+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0368.json,Re: A LA ESPERA DE RESPUESTA,desconocido,2026-04-22 00:48:07+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0369.json,Queja,desconocido,2026-04-21 22:24:26+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_037.json,Re: CamScanner 22-09-2026 12.17.pdf,desconocido,2026-09-25 17:47:53+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0370.json,Cambio de datos,desconocido,2026-04-21 19:14:23+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0371.json,You've received a Business Manager partner request,desconocido,2026-04-21 15:59:37+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0372.json,Inconformidad en cobro por corte,desconocido,2026-04-21 15:49:40+00:00,queja,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0373.json,Solicitud de exoneración de cláusula de permanencia y cancelación de servicios,desconocido,2026-04-17 22:09:40+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0374.json,(sin asunto),desconocido,2026-04-17 12:25:58+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0375.json,(sin asunto),desconocido,2026-04-17 12:24:01+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0376.json,Re:,desconocido,2026-04-16 14:06:10+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0377.json,Retiro de internet,desconocido,2026-04-15 22:28:20+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0378.json,Mala instalación,desconocido,2026-04-14 11:18:24+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0379.json,Re:,desconocido,2026-04-10 22:29:36+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_038.json,Re: Solicitud de retiro de tv ya que tengo un combo solo quiero dejar el internet,desconocido,2026-09-25 17:35:10+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0380.json,(sin asunto),desconocido,2026-04-10 21:56:11+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0381.json,(sin asunto),desconocido,2026-04-10 13:26:47+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0382.json,Re: RESPUESTA REQUERIMIENTO 22 DE MARZO 2026,desconocido,2026-04-10 12:50:52+00:00,otro,informativo,media,AUTO: etiquetado por Claude Haiku
+correo_0383.json,Derecho de petición,desconocido,2026-04-10 12:50:31+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0384.json,Re: RESPUESTA REQUERIMIENTO 22 DE MARZO 2026,desconocido,2026-04-10 12:49:19+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0385.json,(sin asunto),desconocido,2026-04-10 11:27:25+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0386.json,Re: A LA ESPERA DE RESPUESTA,desconocido,2026-04-10 02:36:34+00:00,queja,otro,media,AUTO: etiquetado por Claude Haiku
+correo_0387.json,Re: Solicitud cancelación de contrato por incumplimiento,desconocido,2026-04-09 23:52:10+00:00,peticion,retiro,alta,AUTO: etiquetado por Claude Haiku
+correo_0388.json,Solicitud factura y soportes servicio internet y tv,desconocido,2026-04-09 17:36:37+00:00,peticion,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0389.json,Solicitud cancelación de contrato,desconocido,2026-04-08 20:20:54+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_039.json,Re: CamScanner 22-09-2026 12.17.pdf,desconocido,2026-09-25 17:10:52+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0390.json,Re: radicado o queja,desconocido,2026-04-08 17:41:20+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0391.json,radicado o queja,desconocido,2026-04-07 22:43:31+00:00,otro,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0392.json,"Miles de metros cuadrados de fábrica en producción simultánea, ¡tu pedido nunca se retrasará! China Tangshan ZhengCheng Electric Co. Ltd. está buscando socios mayoristas para colaborar",desconocido,2026-04-07 21:48:48+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0393.json,Presentación de Nuestros Canales de Televisión MIC TV PERÚ,desconocido,2026-04-07 21:36:34+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0394.json,Fwd: Solicitud cancelación de contrato por incumplimiento,desconocido,2026-04-07 16:19:40+00:00,peticion,retiro,alta,AUTO: etiquetado por Claude Haiku
+correo_0395.json,Re: Cancelación servicio internet y televisión ,desconocido,2026-04-07 12:47:46+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0396.json,Re: A LA ESPERA DE RESPUESTA,desconocido,2026-04-06 23:08:09+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0397.json,Re: In conformidad,desconocido,2026-04-06 17:52:46+00:00,queja,otro,media,AUTO: etiquetado por Claude Haiku
+correo_0398.json,Re: In conformidad,desconocido,2026-04-06 17:49:07+00:00,queja,otro,media,AUTO: etiquetado por Claude Haiku
+correo_0399.json,Re: In conformidad,desconocido,2026-04-06 15:42:29+00:00,queja,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_040.json,RE: Solicitud Cancelación de Servicio- Contrato correspondiente a 1023015879 ,desconocido,2026-09-25 14:18:32+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0400.json,Re:,desconocido,2026-04-06 15:34:24+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0401.json,Re:,desconocido,2026-04-06 15:07:09+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0402.json,Re:,desconocido,2026-04-06 14:59:39+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0403.json,Re:,desconocido,2026-04-06 14:58:59+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0404.json,Re:,desconocido,2026-04-06 14:58:12+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0405.json,Re:,desconocido,2026-04-06 14:57:14+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0406.json,Re:,desconocido,2026-04-06 14:54:58+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0407.json,(sin asunto),desconocido,2026-04-06 14:53:32+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0408.json,Re: buen día si porfa para un cambio de clave,desconocido,2026-04-06 14:52:26+00:00,peticion,actualizacion_datos,media,AUTO: etiquetado por Claude Haiku
+correo_0409.json,Re: In conformidad,desconocido,2026-04-06 14:43:35+00:00,queja,otro,media,AUTO: etiquetado por Claude Haiku
+correo_041.json,(sin asunto),desconocido,2026-09-24 22:47:59+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0410.json,(sin asunto),desconocido,2026-04-06 14:42:21+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0411.json,Re: buen día si porfa para un cambio de clave,desconocido,2026-04-06 14:34:30+00:00,peticion,actualizacion_datos,baja,AUTO: etiquetado por Claude Haiku
+correo_0412.json,(sin asunto),desconocido,2026-04-04 21:09:04+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0413.json,(sin asunto),desconocido,2026-04-02 22:32:40+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0414.json,In conformidad,desconocido,2026-04-02 18:38:22+00:00,queja,otro,media,AUTO: etiquetado por Claude Haiku
+correo_0415.json,(sin asunto),desconocido,2026-04-02 17:46:36+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0416.json,(sin asunto),desconocido,2026-04-02 14:19:50+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0417.json,Quiero saber por qué no mean activado el servicio de Internet si ya pague por que tanta demora,desconocido,2026-04-02 12:12:48+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0418.json,Reclamo por cobro indebido por factura de internet y TV,desconocido,2026-04-02 00:43:25+00:00,queja,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0419.json,(sin asunto),desconocido,2026-04-02 00:18:29+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_042.json,No he podido realizar el pago del internet.,desconocido,2026-09-23 21:03:51+00:00,queja,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0420.json,(sin asunto),desconocido,2026-04-01 22:59:56+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0421.json,(sin asunto),desconocido,2026-04-01 21:06:29+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0422.json,(sin asunto),desconocido,2026-04-01 21:00:00+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0423.json,Hola buenos dias esque ya pagamos el internet y la reconexion pero no me responden de watsapp,desconocido,2026-04-01 20:34:39+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0424.json,Re: A LA ESPERA DE RESPUESTA,desconocido,2026-04-01 15:46:14+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0425.json,Re: Cancelación servicio internet y televisión ,desconocido,2026-04-01 13:02:23+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0426.json,(sin asunto),desconocido,2026-04-01 12:14:51+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0427.json,Re: Queja por incumplimiento de visita técnica y fallas en el servicio de internet,desconocido,2026-04-01 03:28:26+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0428.json,(sin asunto),desconocido,2026-03-31 23:07:41+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0429.json,(sin asunto),desconocido,2026-03-31 23:06:31+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_043.json,Solicitud de retiro de tv ya que tengo un combo solo quiero dejar el internet,desconocido,2026-09-23 14:43:21+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0430.json,(sin asunto),desconocido,2026-03-31 22:45:23+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0431.json,PQR SALDO MORA,desconocido,2026-03-31 22:23:33+00:00,queja,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0432.json,Solicitud de reunión durante mi visita a Colombia en Mayo,desconocido,2026-03-31 16:02:25+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0433.json,Impacto del precio de fibra en proyectos FTTH,desconocido,2026-03-31 13:12:02+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0434.json,Re:,desconocido,2026-03-28 17:04:35+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0435.json,Re:,desconocido,2026-03-28 17:03:57+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0436.json,Re:,desconocido,2026-03-28 16:59:33+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0437.json,Re:,desconocido,2026-03-28 16:56:00+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0438.json,Re:,desconocido,2026-03-28 16:54:03+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0439.json,Re:,desconocido,2026-03-28 16:49:51+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_044.json,Cancelación del servicio de parabolica,desconocido,2026-09-23 12:25:10+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0440.json,Copia del contrato,desconocido,2026-03-28 11:50:58+00:00,peticion,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0441.json,Para atencionalcliente Caja 1x8 splitter y adaptador SC/APC,desconocido,2026-03-28 06:51:46+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0442.json,Re: A LA ESPERA DE RESPUESTA,desconocido,2026-03-27 00:12:11+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0443.json,Re: Actualización de datos,desconocido,2026-03-26 17:30:53+00:00,peticion,actualizacion_datos,media,AUTO: etiquetado por Claude Haiku
+correo_0444.json,(sin asunto),desconocido,2026-03-25 22:29:29+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0445.json,Re: Cancelación servicio internet y televisión ,desconocido,2026-03-25 00:11:27+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0446.json,Actualización de datos,desconocido,2026-03-24 23:35:59+00:00,peticion,actualizacion_datos,baja,AUTO: etiquetado por Claude Haiku
+correo_0447.json,Re: Cancelación servicio internet y televisión ,desconocido,2026-03-24 13:24:03+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0448.json,Queja por internet,desconocido,2026-03-24 13:13:08+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0449.json,(sin asunto),desconocido,2026-03-23 18:04:41+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_045.json,RV: Solicitud de cancelación inmediata del servicio de televisión y revisión de tarifa de internet,desconocido,2026-09-22 22:33:49+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0450.json,Facturas,desconocido,2026-03-22 18:02:46+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0451.json,Retiro de servicios de Internet,desconocido,2026-03-22 17:32:31+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0452.json,Retiro,desconocido,2026-03-21 12:43:46+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0453.json,Retiro de sus servicios de internet y televisión,desconocido,2026-03-21 12:41:55+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0454.json,"¡Una buena reputación proviene de altas ventas! Actualmente, la fábrica china de equipos para actividades al aire libre Fishkool, reconocida por más de cien empresas, busca nuevos socios de colaboración.",desconocido,2026-03-20 20:04:15+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0455.json,Solicitud de translado,desconocido,2026-03-20 20:35:56+00:00,peticion,otro,media,AUTO: etiquetado por Claude Haiku
+correo_0456.json,Translado autorización,desconocido,2026-03-20 20:34:47+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0457.json,¿Cómo encontrar las principales fábricas de origen en la industria? Aquí: Tangshan ZhengCheng Electric Co. Ltd.,desconocido,2026-03-20 12:05:57+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0458.json,Radicar,desconocido,2026-03-19 22:17:31+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0459.json,Impacto del precio de fibra en proyectos FTTH,desconocido,2026-03-19 14:23:02+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_046.json,CamScanner 22-09-2026 12.17.pdf,desconocido,2026-09-22 17:29:34+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0460.json,Re: Fw: Cancelación servicio internet y televisión ,desconocido,2026-03-18 16:48:25+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0461.json,Re: CANCELACIÓN DEL SERVICIO POR INELIGENCIA,desconocido,2026-03-18 16:40:54+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0462.json,Re: Reclamo de factura y reconexión ley 142 de 1994 gestor normativo,desconocido,2026-03-05 16:56:52+00:00,queja,facturacion,alta,AUTO: etiquetado por Claude Haiku
+correo_0463.json,Re: A LA ESPERA DE RESPUESTA,desconocido,2026-03-18 02:41:20+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0464.json,Re:,desconocido,2026-03-18 02:16:56+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0465.json,retiro de servicio de parabolica,desconocido,2026-03-18 02:15:59+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0466.json,(sin asunto),desconocido,2026-03-18 02:11:41+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0467.json,Re:,desconocido,2026-03-18 02:14:34+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0468.json,(sin asunto),desconocido,2026-03-18 01:53:32+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0469.json,(sin asunto),desconocido,2026-03-18 00:09:02+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_047.json,Fwd: Solicitud de no cobro del mes de septiembre de 2026,desconocido,2026-09-22 13:41:12+00:00,peticion,facturacion,media,AUTO: etiquetado por Claude Haiku
+correo_0470.json,(sin asunto),desconocido,2026-03-17 23:54:59+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0471.json,(sin asunto),desconocido,2026-03-17 23:48:28+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0472.json,Re:,desconocido,2026-03-17 17:49:45+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0473.json,CANCELACIÓN DEL SERVICIO POR INELIGENCIA,desconocido,2026-03-17 14:37:15+00:00,peticion,retiro,alta,AUTO: etiquetado por Claude Haiku
+correo_0474.json,Re: Fw: Cancelación servicio internet y televisión ,desconocido,2026-03-16 20:36:40+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0475.json,Re: Queja,desconocido,2026-03-16 20:32:30+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0476.json,Queja,desconocido,2026-03-16 19:45:50+00:00,queja,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0477.json,Retiro de servicio,desconocido,2026-03-16 19:23:48+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0478.json,Re: Presento problemas con la señal de mi tv me colaboran cc 1083433927soacha paraíso Jose miguel herrerat,desconocido,2026-03-16 15:21:44+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0479.json,Problemas con el cable,desconocido,2026-03-16 13:58:16+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_048.json,Tarifas Marítimas Competitivas de China a Sudamérica | Tiempo de Tránsito Estable y Servicio Profesional,desconocido,2026-09-22 10:02:57+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0480.json,Presento problemas con la señal de mi tv me colaboran cc 1083433927soacha paraíso Jose miguel herrerat,desconocido,2026-03-15 22:39:15+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0481.json,RV: Envío de Derecho de Petición por falla en el servicio de internet,desconocido,2026-03-14 16:09:47+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0482.json,Buen día me gustaría saber si tienes cobertura en Ciudad Bolívar o cuál es el número de contacto para poder obtener más información,desconocido,2026-03-14 14:07:33+00:00,peticion,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_0483.json,Re:,desconocido,2026-03-13 02:43:11+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0484.json,Queja por incumplimiento de visita técnica y fallas en el servicio de internet,desconocido,2026-03-12 20:59:59+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0485.json,Solicitud certificación afiliación al servicio,desconocido,2026-03-11 16:08:13+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0486.json,Undelivered Mail Returned to Sender,desconocido,2026-03-11 16:05:17+00:00,otro,spam_publicidad,baja,AUTO: etiquetado por Claude Haiku
+correo_0487.json,(sin asunto),desconocido,2026-03-11 14:49:30+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0488.json,Re:,desconocido,2026-03-10 20:06:09+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0489.json,Re:,desconocido,2026-03-10 14:04:53+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku
+correo_049.json,"Re: Asunto: PQR – 25 días sin servicio, cobro sin descuentos, solicitud de cancelación y dificultades para presentar PQRv",desconocido,2026-09-21 19:43:42+00:00,queja,retiro,alta,AUTO: etiquetado por Claude Haiku
+correo_0490.json,Suspensión del servicio,desconocido,2026-03-10 13:55:09+00:00,peticion,sin_info,media,AUTO: etiquetado por Claude Haiku
+correo_0491.json,Conexión de internet intermitente,desconocido,2026-03-10 13:11:13+00:00,queja,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0492.json,Re:,desconocido,2026-03-10 12:47:24+00:00,otro,otro,baja,AUTO: etiquetado por Claude Haiku
+correo_0493.json,(sin asunto),desconocido,2026-03-09 22:55:33+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0494.json,Retiro de servicio de parabólica,desconocido,2026-03-09 20:43:09+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0495.json,Solicitud - restauracion de servicio,desconocido,2026-03-09 15:02:43+00:00,peticion,soporte_tecnico,media,AUTO: etiquetado por Claude Haiku
+correo_0496.json,(sin asunto),desconocido,2026-03-08 17:40:09+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0497.json,Re: Queja por políticas y trato arbitrario durante migración de la tecnología y llamada de agendamiento con FALTA DE RESPETO,desconocido,2026-03-07 16:05:01+00:00,queja,soporte_tecnico,alta,AUTO: etiquetado por Claude Haiku
+correo_0498.json,Re: Servicio,desconocido,2026-03-07 16:03:50+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_0499.json,Re:,desconocido,2026-03-06 20:26:11+00:00,otro,sin_info,baja,AUTO: etiquetado por Claude Haiku
+correo_050.json,Solicitud Cancelación de Servicio- Contrato correspondiente a 1023015879 ,desconocido,2026-09-21 14:33:01+00:00,peticion,retiro,media,AUTO: etiquetado por Claude Haiku
+correo_0500.json,Re:,desconocido,2026-03-06 20:26:03+00:00,otro,informativo,baja,AUTO: etiquetado por Claude Haiku

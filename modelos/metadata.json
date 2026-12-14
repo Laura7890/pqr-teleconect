@@ -1,0 +1,39 @@
+{
+  "fecha": "2026-11-14T14:22:34.511511",
+  "correos_totales": 534,
+  "exactitud_tipo": 0.8322981366459627,
+  "exactitud_categoria": 0.6459627329192547,
+  "mejores_params_tipo": {
+    "clf__C": 2.0,
+    "tfidf__max_features": 1000,
+    "tfidf__min_df": 2,
+    "tfidf__ngram_range": [
+      1,
+      1
+    ]
+  },
+  "mejores_params_categoria": {
+    "clf__C": 2.0,
+    "tfidf__max_features": 3000,
+    "tfidf__min_df": 2,
+    "tfidf__ngram_range": [
+      1,
+      1
+    ]
+  },
+  "clases_tipo": [
+    "otro",
+    "peticion",
+    "queja"
+  ],
+  "clases_categoria": [
+    "actualizacion_datos",
+    "facturacion",
+    "informativo",
+    "otro",
+    "retiro",
+    "sin_info",
+    "soporte_tecnico",
+    "spam_publicidad"
+  ]
+}

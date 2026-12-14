@@ -1,0 +1,12 @@
+{
+  "jefa": {
+    "rol": "admin",
+    "sal": "c7227499ca9cbb8eb4bdd6a0f6ca313f",
+    "hash": "14f50910c93c684159a853386153d84cd61849328ba34f3b24fa79efab120bad"
+  },
+  "empleada": {
+    "rol": "usuario",
+    "sal": "83f640a691a8068f2e07446ceb863b1d",
+    "hash": "cf4ba9ef49b15c65766891bfd12b4efc1d0d514e05115d2166f6a92cccf565e2"
+  }
+}
